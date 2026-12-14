@@ -10,4 +10,5 @@ Personal Claude Code plugin (`vibindi`): reusable skills, subagents, commands, a
 - `hooks/hooks.json` — hooks
 
 ## Conventions
-- (add as they emerge)
+- Bump `version` in `.claude-plugin/plugin.json` on every change that should reach installed users (installs are cached by version). Minor bump for new skills/agents/commands, patch for fixes.
+- (add more as they emerge)
