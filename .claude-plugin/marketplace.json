@@ -1,0 +1,13 @@
+{
+  "name": "vibindi",
+  "owner": {
+    "name": "Vishnu Bindiganavile"
+  },
+  "plugins": [
+    {
+      "name": "vibindi",
+      "source": "./",
+      "description": "Vishnu's personal Claude Code toolkit: skills, subagents, commands, and hooks."
+    }
+  ]
+}

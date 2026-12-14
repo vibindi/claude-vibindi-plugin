@@ -1,0 +1,9 @@
+{
+  "name": "vibindi",
+  "version": "0.1.0",
+  "description": "Vishnu's personal Claude Code toolkit: skills, subagents, commands, and hooks.",
+  "author": {
+    "name": "Vishnu Bindiganavile"
+  },
+  "license": "MIT"
+}
